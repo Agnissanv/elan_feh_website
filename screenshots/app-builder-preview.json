@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Élan Fêh — Inspirer, Former, Impacter.",
+      "hasCanvas": false,
+      "bodyTextLen": 4404,
+      "bodyTextHash": "2ae71db78153490e1990228f50a8362e5f651e14a6a579588eb3a83067f918b6",
+      "bodyTextPrefix": "Aller au contenu Élan Fêh Mission Programmes Parcours Voix Nous ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Élan Fêh — Inspirer, Former, Impacter.",
+      "hasCanvas": false,
+      "bodyTextLen": 4359,
+      "bodyTextHash": "ad8de9226b014996a817b947aca4074311caba232c8fd376f405e78640b7e239",
+      "bodyTextPrefix": "Aller au contenu Élan Fêh ONG · CÔTE D'IVOIRE · YOPOUGON · KORHO",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
