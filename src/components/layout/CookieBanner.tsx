@@ -21,7 +21,7 @@ export function CookieBanner() {
     <div
       role="dialog"
       aria-label="Bandeau cookies"
-      className="fixed top-24 right-3 left-3 z-50 rounded-2xl bg-ink/95 p-3 text-foam shadow-[var(--shadow-lift)] backdrop-blur-md md:top-auto md:right-6 md:bottom-6 md:left-auto md:max-w-sm md:p-4"
+      className="fixed right-3 bottom-4 left-3 z-50 flex items-center gap-3 rounded-2xl bg-ink/95 p-3 text-foam shadow-[var(--shadow-lift)] backdrop-blur-md md:right-6 md:bottom-6 md:left-auto md:block md:max-w-sm md:p-4"
     >
       <p className="text-xs leading-relaxed text-peach md:text-sm">
         Cookies essentiels seulement, pour retenir ce choix. Aucun traceur.{" "}
@@ -30,7 +30,7 @@ export function CookieBanner() {
         </Link>
         .
       </p>
-      <div className="mt-2 flex items-center gap-3">
+      <div className="flex shrink-0 items-center gap-3 md:mt-2">
         <Button
           tone="ember"
           className="min-h-10 px-4"
@@ -47,7 +47,7 @@ export function CookieBanner() {
         </Button>
         <Link
           to="/confidentialite"
-          className="text-xs text-almond underline underline-offset-4"
+          className="hidden text-xs text-almond underline underline-offset-4 md:inline"
         >
           Confidentialité
         </Link>
