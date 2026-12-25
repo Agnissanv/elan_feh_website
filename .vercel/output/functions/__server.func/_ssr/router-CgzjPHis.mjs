@@ -4,7 +4,7 @@ import { n as DawnRibbon, r as cn } from "./DawnRibbon-BtfjSAGn.mjs";
 import { n as TriangleAlert } from "../_libs/lucide-react.mjs";
 import { a as union, i as string, n as number, r as object, t as literal } from "../_libs/zod.mjs";
 import { t as Toaster } from "../_libs/sonner.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/router-jWj4G7Uz.js
+//#region node_modules/.nitro/vite/services/ssr/assets/router-CgzjPHis.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var __defProp = Object.defineProperty;
@@ -67,7 +67,7 @@ function CookieBanner() {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 		role: "dialog",
 		"aria-label": "Bandeau cookies",
-		className: "fixed top-24 right-3 left-3 z-50 rounded-2xl bg-ink/95 p-3 text-foam shadow-[var(--shadow-lift)] backdrop-blur-md md:top-auto md:right-6 md:bottom-6 md:left-auto md:max-w-sm md:p-4",
+		className: "fixed right-3 bottom-4 left-3 z-50 flex items-center gap-3 rounded-2xl bg-ink/95 p-3 text-foam shadow-[var(--shadow-lift)] backdrop-blur-md md:right-6 md:bottom-6 md:left-auto md:block md:max-w-sm md:p-4",
 		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
 			className: "text-xs leading-relaxed text-peach md:text-sm",
 			children: [
@@ -81,7 +81,7 @@ function CookieBanner() {
 				"."
 			]
 		}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-			className: "mt-2 flex items-center gap-3",
+			className: "flex shrink-0 items-center gap-3 md:mt-2",
 			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
 				tone: "ember",
 				className: "min-h-10 px-4",
@@ -94,7 +94,7 @@ function CookieBanner() {
 				children: "Compris"
 			}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Link, {
 				to: "/confidentialite",
-				className: "text-xs text-almond underline underline-offset-4",
+				className: "hidden text-xs text-almond underline underline-offset-4 md:inline",
 				children: "Confidentialité"
 			})]
 		})]
@@ -362,7 +362,7 @@ function PreviewHostBridge() {
 function AuthProvider({ children }) {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(import_jsx_runtime.Fragment, { children });
 }
-var styles_default = "/assets/styles-O8uu90B2.css";
+var styles_default = "/assets/styles-Blz3qg7E.css";
 var Route$6 = createRootRoute({
 	head: () => ({
 		meta: [
@@ -429,7 +429,7 @@ function RootDocument() {
 		})]
 	});
 }
-var $$splitComponentImporter$5 = () => import("./routes-YBvViW50.mjs");
+var $$splitComponentImporter$5 = () => import("./routes-DTcCxjz0.mjs");
 var Route$5 = createFileRoute("/")({ component: lazyRouteComponent($$splitComponentImporter$5, "component") });
 var $$splitComponentImporter$4 = () => import("./cgu-C7nIBFwB.mjs");
 var Route$4 = createFileRoute("/cgu")({
